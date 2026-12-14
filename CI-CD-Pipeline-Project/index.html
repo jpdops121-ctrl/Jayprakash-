@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jayprakash's Cloud and DevOps Engineering Portfolio">
+    <title>Jayprakash | Cloud & DevOps Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">JAY<span>.</span></a>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+    </nav>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">CLOUD & DEVOPS ENGINEERING</p>
+            <h1>Hi, I'm <span>Jayprakash.</span></h1>
+            <h2>Building, Automating & Deploying Applications.</h2>
+            <p class="intro">
+                An aspiring Cloud and DevOps Engineer passionate about
+                Linux, AWS, Docker, Kubernetes and CI/CD automation.
+                Learning by building practical projects.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">Explore Projects</a>
+                <a href="https://github.com/jpdops121-ctrl"
+                   target="_blank" rel="noopener noreferrer"
+                   class="btn secondary">GitHub Profile</a>
+            </div>
+        </div>
+        <div class="terminal">
+            <div class="terminal-header">
+                <span></span><span></span><span></span>
+                <p>jay@devops:~</p>
+            </div>
+            <div class="terminal-body">
+                <p><span class="green">$</span> whoami</p>
+                <p>Jayprakash</p>
+                <p><span class="green">$</span> focus --area</p>
+                <p>Cloud | DevOps | Automation</p>
+                <p><span class="green">$</span> current-project</p>
+                <p>CI/CD Pipeline</p>
+                <p><span class="green">$</span> <span class="cursor">_</span></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <p class="eyebrow">INTRODUCTION</p>
+        <h2>About Me</h2>
+        <p class="section-description">
+            I am developing practical skills in cloud computing and
+            DevOps through hands-on projects. My learning focuses on
+            understanding infrastructure, containerization, automation,
+            deployment workflows and cloud security.
+        </p>
+    </section>
+
+    <section id="skills" class="section dark-section">
+        <p class="eyebrow">MY TOOLKIT</p>
+        <h2>Technologies & Skills</h2>
+        <div class="skills-grid">
+            <div class="skill">Linux</div>
+            <div class="skill">Git & GitHub</div>
+            <div class="skill">AWS</div>
+            <div class="skill">Docker</div>
+            <div class="skill">Kubernetes</div>
+            <div class="skill">Terraform</div>
+            <div class="skill">GitHub Actions</div>
+            <div class="skill">CI/CD</div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <p class="eyebrow">WHAT I'VE BUILT</p>
+        <h2>Projects</h2>
+
+        <div class="projects-grid">
+            <article class="project-card">
+                <p class="project-number">01 / CLOUD</p>
+                <h3>AWS EC2 to S3 Integration</h3>
+                <p>
+                    Configured secure private S3 access from an EC2
+                    instance using IAM roles and AWS CLI without
+                    static access keys.
+                </p>
+                <div class="tags">AWS · EC2 · S3 · IAM</div>
+                <a href="https://github.com/jpdops121-ctrl/Jayprakash-/tree/main/AWS-EC2-S3-IAM-Role"
+                   target="_blank" rel="noopener noreferrer">View Project →</a>
+            </article>
+
+            <article class="project-card">
+                <p class="project-number">02 / CONTAINERS</p>
+                <h3>Kubernetes Nginx Deployment</h3>
+                <p>
+                    Deployed an Nginx application on Minikube using
+                    Kubernetes Deployment with three replicas and
+                    a NodePort service.
+                </p>
+                <div class="tags">Docker · Kubernetes · Nginx</div>
+                <a href="https://github.com/jpdops121-ctrl/Jayprakash-/tree/main/Kubernetes-Nginx"
+                   target="_blank" rel="noopener noreferrer">View Project →</a>
+            </article>
+
+            <article class="project-card">
+                <p class="project-number">03 / AUTOMATION</p>
+                <h3>CI/CD Pipeline Project</h3>
+                <p>
+                    Building an automated workflow for code validation,
+                    testing, Docker image creation and website deployment
+                    using GitHub Actions.
+                </p>
+                <div class="tags">GitHub Actions · Docker · CI/CD</div>
+                <span class="project-status">Currently Building</span>
+            </article>
+        </div>
+    </section>
+
+    <section class="contact">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Explore my work on GitHub.</h2>
+        <a href="https://github.com/jpdops121-ctrl"
+           target="_blank" rel="noopener noreferrer"
+           class="btn primary">Visit GitHub</a>
+    </section>
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Jayprakash. Built with HTML, CSS & JavaScript.</p>
+    <p>Cloud · DevOps · Continuous Learning</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
